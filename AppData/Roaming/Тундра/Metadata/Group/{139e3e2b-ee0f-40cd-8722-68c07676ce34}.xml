@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{139e3e2b-ee0f-40cd-8722-68c07676ce34}">
+		<property name="volume">
+			<value>4</value>
+		</property>
+		<property name="name">
+			<value>explosions</value>
+		</property>
+		<property name="instanceStealing">
+			<value>4</value>
+		</property>
+		<relationship name="masters">
+			<destination>{ac861965-c57c-4d62-95a4-a6b791c6da70}</destination>
+			<destination>{a3dafa13-4c62-4091-9a17-edaf543e1782}</destination>
+			<destination>{d7fac8c5-79fa-4eee-99d2-88e617b6e398}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{11828de4-fa1d-4420-a0ea-7969dfdfac79}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6c9707df-b579-4e9a-8ab3-b2716ecf898b}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{263a460b-2a72-41d2-9ca2-a28b14f64d2d}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{11828de4-fa1d-4420-a0ea-7969dfdfac79}">
+		<relationship name="effects">
+			<destination>{95ba5e9f-5734-45b2-b374-2b94c8fc0c04}</destination>
+			<destination>{7bc26f7c-9ede-4078-b776-2be79b508886}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6c9707df-b579-4e9a-8ab3-b2716ecf898b}" />
+	<object class="MixerBusFader" id="{95ba5e9f-5734-45b2-b374-2b94c8fc0c04}" />
+	<object class="Sidechain" id="{7bc26f7c-9ede-4078-b776-2be79b508886}" />
+</objects>
